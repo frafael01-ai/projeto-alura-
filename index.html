@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroFuturo | Agronegócio Sustentável</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f4;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1b4332;
+            color: #ffffff;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #52b788;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-top: 4px solid #40916c;
+        }
+
+        .card h3 {
+            color: #1b4332;
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            background-color: #081c15;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AgroFuturo</h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#pilares">Pilares</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>A Inovação do Campo ao Futuro</h2>
+        <p>Conectando tecnologia, alta produtividade e preservação ambiental.</p>
+    </section>
+
+    <main class="container">
+        <section id="sobre">
+            <h2>O Papel do Agronegócio</h2>
+            <p>O agronegócio moderno vai além do cultivo tradicional: integra biotecnologia, análise de dados e práticas sustentáveis para alimentar o mundo garantindo a conservação dos recursos naturais.</p>
+        </section>
+
+        <section id="pilares" class="grid">
+            <article class="card">
+                <h3>Agro 4.0 & Tecnologia</h3>
+                <p>Uso de drones, sensores IoT e inteligência artificial para otimização de safras e redução do uso de insumos.</p>
+            </article>
+
+            <article class="card">
+                <h3>Sustentabilidade</h3>
+                <p>Técnicas como rotação de culturas, plantio direto e integração lavoura-pecuária-floresta (ILPF).</p>
+            </article>
+
+            <article class="card">
+                <h3>Impacto Econômico</h3>
+                <p>Geração de empregos, forte participação nas exportações e desenvolvimento regional contínuo.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <p>&copy; 2026 Projeto AgroFuturo — Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
